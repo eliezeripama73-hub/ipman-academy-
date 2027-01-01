@@ -1,9 +1,11 @@
-IPMAN ACADEMY — EDITION ANGLAIS v4
+IPMAN ACADEMY COMPLETE ENGLISH — ANDROID
 
-1. Mettre à jour les fichiers du dépôt GitHub existant avec les fichiers de cette archive.
-2. Attendre la publication GitHub Pages.
-3. Ouvrir le site dans Chrome Android.
-4. Menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
-5. Lancer IPMAN ACADEMY depuis l'écran d'accueil.
+1. Publie le contenu du dossier sur GitHub Pages en HTTPS.
+2. Ouvre https://eliezeripama73-hub.github.io/ipman-academy-/ dans Chrome.
+3. Recharge la page après le déploiement.
+4. Menu ⋮ > Installer l’application ou Ajouter à l’écran d’accueil.
+5. Pour le Speaking Lab, autorise le microphone. La reconnaissance vocale dépend du navigateur et peut nécessiter Internet.
 
-Le programme contient 30 leçons d'anglais américain de A1 à C2. La progression est sauvegardée dans le navigateur local. Exporter une sauvegarde depuis l'onglet Historique avant de changer d'appareil.
+Le coach vocal est actuellement guidé et n’est pas encore un agent IA génératif libre. Une vraie IA nécessite un backend sécurisé et un service IA connecté.
+
+Les résultats restent locaux dans le navigateur. Exporte régulièrement une sauvegarde depuis Historique.

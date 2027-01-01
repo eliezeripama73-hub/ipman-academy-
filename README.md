@@ -1,18 +1,19 @@
-# IPMAN ACADEMY — English Edition v4
+# IPMAN ACADEMY — COMPLETE ENGLISH
 
-Plateforme progressive d’apprentissage de l’anglais américain, du niveau A1 au C2.
+Plateforme d’apprentissage de l’anglais américain, avec explications en français puis davantage d’anglais au fil des niveaux.
 
-## Contenu
-- 30 leçons réparties sur six niveaux : A1, A2, B1, B2, C1 et C2.
-- Grammaire, vocabulaire, conversations, expressions idiomatiques, anglais professionnel et expression avancée.
-- Quiz corrigés, scores, temps d’étude, série de jours et historique.
-- Export et import manuel de la progression.
-- Application web installable (PWA) et mode hors connexion après le premier chargement.
+## Parcours
+- 90 leçons progressives, du prérequis A1 au C2 (six niveaux CECRL).
+- Grammaire, vocabulaire, temps, verbes, phrasal verbs, idiomes, prononciation, conversation, lecture, écriture, anglais professionnel, académique et médical.
+- Quiz corrigés, progression et historique local, import/export de sauvegarde.
+- Images pédagogiques intégrées.
+- Speaking Lab : scénarios guidés, reconnaissance vocale (si le navigateur la prend en charge), synthèse vocale en anglais américain et conseils simples.
 
-## Mise à jour du site GitHub Pages
-Remplacer les fichiers `index.html`, `app.js`, `styles.css`, `sw.js`, `manifest.webmanifest` et les ressources correspondantes dans le dépôt existant. Ne pas créer un nouveau dépôt.
+## Important — coach vocal
+Le Speaking Lab actuel est un coach vocal guidé, pas encore un agent IA génératif libre. Il utilise les API vocales du navigateur (notamment SpeechRecognition/Web Speech API) lorsqu’elles sont disponibles. La reconnaissance vocale peut nécessiter une connexion et une autorisation du microphone. Pour un véritable agent IA capable de dialoguer librement, il faudra connecter un modèle conversationnel via un backend sécurisé ; ne jamais placer une clé API secrète dans le JavaScript public.
 
-La base IndexedDB garde le nom `ipman-academy-db` et le magasin `events` afin de conserver les activités déjà enregistrées dans le même navigateur et sur la même adresse de site. Les anciens résultats d’informatique restent dans l’historique comme anciens cours, mais le programme actif est désormais uniquement l’anglais.
+## Publication GitHub Pages
+Téléverser le contenu de ce dossier à la racine du dépôt, valider le commit, puis attendre le déploiement GitHub Pages. Recharger le site. Si l’ancienne version reste en cache, fermer l’application installée et la rouvrir, ou vider les données du site après avoir exporté la sauvegarde.
 
-## Limite importante
-La progression est enregistrée localement dans le navigateur de l’appareil. Elle ne se synchronise pas automatiquement entre plusieurs appareils et ne constitue pas encore un compte utilisateur en ligne.
+## Données
+Les résultats sont stockés localement dans IndexedDB sur cet appareil/navigateur. Exporter régulièrement la sauvegarde. Il n’y a pas encore de compte cloud ni de synchronisation multi-appareils.
