@@ -1,0 +1,21 @@
+INSTALLER IPMAN ACADEMY SUR ANDROID (TECNO / CHROME)
+
+IMPORTANT : le fichier ZIP n'est pas une application APK. IPMAN ACADEMY est une application web installable (PWA). Pour l'installer avec son icône et son mode plein écran, il faut d'abord publier le dossier du site sur une adresse HTTPS.
+
+1. Décompresse IPMAN-ACADEMY-v3.zip.
+2. Publie le contenu du dossier ipman-academy sur un hébergement web HTTPS (par exemple un hébergeur statique).
+3. Sur ton téléphone, ouvre l'adresse HTTPS dans Google Chrome.
+4. Ouvre le menu ⋮ de Chrome.
+5. Choisis « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+6. Confirme. L'icône IPMAN apparaîtra parmi tes applications.
+
+Si l'option Installer n'apparaît pas :
+- vérifie que le site est en HTTPS ;
+- ouvre-le dans Chrome, pas dans un navigateur intégré à une autre application ;
+- recharge la page après quelques secondes ;
+- utilise « Ajouter à l'écran d'accueil » si « Installer l'application » n'est pas proposé.
+
+PROGRESSION ET SAUVEGARDE
+Les résultats sont stockés dans le navigateur de cet appareil. Dans l'onglet Historique, utilise « Exporter ma sauvegarde » régulièrement. Pour restaurer, utilise « Importer ». La synchronisation entre plusieurs appareils nécessitera ultérieurement un compte et un serveur.
+
+L'application ne peut pas être installée directement depuis le ZIP comme un APK. Ne télécharge pas d'APK non officiel prétendant être cette application.
