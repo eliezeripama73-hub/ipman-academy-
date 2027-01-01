@@ -1,7 +1,7 @@
 {
   "name": "IPMAN ACADEMY",
   "short_name": "IPMAN",
-  "description": "Apprendre, pratiquer et suivre sa progression.",
+  "description": "Plateforme complète d’apprentissage de l’anglais américain, du niveau A1 au C2.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
